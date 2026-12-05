@@ -8,7 +8,6 @@ This project tests author attribution across 50 English-language philosophical w
 - **manifest.csv** records author, title, source edition, translator where listed, split, and text length. The final field records the half-open paragraph-block range used for each source. These ranges are counted after removing the Project Gutenberg header and splitting on blank lines.
 - **raw_corpus/** contains the 52 original Project Gutenberg source files used to regenerate the 50 works.
 - **corpus/** contains the 50 cleaned, UTF-8 texts. A row represents a standalone work, including separately published short dialogues and essays. Multi-volume sources for two works were joined. Some editions are translations or contain collected essays. The scope is the work's main text, with editorial matter removed where identified.
-- **Screencast notes.md** gives an eight-minute outline and a short live demonstration.
 
 ## Running the notebook
 
