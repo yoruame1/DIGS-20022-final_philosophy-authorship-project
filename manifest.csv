@@ -1,0 +1,51 @@
+book_id,author,title,translator,source,file,split,word_count,body_block_ranges
+1497,Plato,The Republic,Benjamin Jowett,https://www.gutenberg.org/ebooks/1497,corpus/1497.txt,train,118348,1497: 391:4720
+1600,Plato,Symposium,Benjamin Jowett,https://www.gutenberg.org/ebooks/1600,corpus/1600.txt,train,22119,1600: 57:240
+1636,Plato,Phaedrus,Benjamin Jowett,https://www.gutenberg.org/ebooks/1636,corpus/1636.txt,test,23044,1636: 82:493
+1658,Plato,Phaedo,Benjamin Jowett,https://www.gutenberg.org/ebooks/1658,corpus/1658.txt,train,27330,1658: 71:706
+1672,Plato,Gorgias,Benjamin Jowett,https://www.gutenberg.org/ebooks/1672,corpus/1672.txt,train,35793,1672: 131:1251
+1572,Plato,Timaeus,Benjamin Jowett,https://www.gutenberg.org/ebooks/1572,corpus/1572.txt,train,32441,1572: 186:314
+1726,Plato,Theaetetus,Benjamin Jowett,https://www.gutenberg.org/ebooks/1726,corpus/1726.txt,train,31227,1726: 193:1223
+1750,Plato,Laws,Benjamin Jowett,https://www.gutenberg.org/ebooks/1750,corpus/1750.txt,test,140419,1750: 361:2311
+1591,Plato,Protagoras,Benjamin Jowett,https://www.gutenberg.org/ebooks/1591,corpus/1591.txt,train,22868,1591: 39:500
+1735,Plato,Sophist,Benjamin Jowett,https://www.gutenberg.org/ebooks/1735,corpus/1735.txt,train,22033,1735: 117:1294
+1998,Friedrich Nietzsche,Thus Spake Zarathustra: A Book for All and None,Thomas Common,https://www.gutenberg.org/ebooks/1998,corpus/1998.txt,train,89816,1998: 136:3833
+4363,Friedrich Nietzsche,Beyond Good and Evil,Helen Zimmern,https://www.gutenberg.org/ebooks/4363,corpus/4363.txt,train,62385,4363: 9:371
+52319,Friedrich Nietzsche,The Genealogy of Morals,Horace B. Samuel,https://www.gutenberg.org/ebooks/52319,corpus/52319.txt,train,51724,52319: 18:236
+51356,Friedrich Nietzsche,"The Birth of Tragedy; or, Hellenism and Pessimism",William A. Haussmann,https://www.gutenberg.org/ebooks/51356,corpus/51356.txt,train,46497,51356: 62:306
+19322,Friedrich Nietzsche,The Antichrist,H. L. Mencken,https://www.gutenberg.org/ebooks/19322,corpus/19322.txt,test,27052,19322: 38:239
+52190,Friedrich Nietzsche,Ecce Homo,Anthony M. Ludovici,https://www.gutenberg.org/ebooks/52190,corpus/52190.txt,train,35952,52190: 35:325
+52881,Friedrich Nietzsche,"The Joyful Wisdom (""La Gaya Scienza"")",Paul V. Cohn,https://www.gutenberg.org/ebooks/52881,corpus/52881.txt,train,83782,52881: 42:1155
+51935,Friedrich Nietzsche,"Human, All Too Human",Helen Zimmern; Paul V. Cohn,https://www.gutenberg.org/ebooks/51935 | https://www.gutenberg.org/ebooks/37841,corpus/51935.txt,train,172024,51935: 36:1389 | 37841: 22:1624
+39955,Friedrich Nietzsche,The Dawn of Day,J. M. Kennedy,https://www.gutenberg.org/ebooks/39955,corpus/39955.txt,train,90126,39955: 35:1363
+51548,Friedrich Nietzsche,Early Greek Philosophy & Other Essays,Maximilian A. Mügge,https://www.gutenberg.org/ebooks/51548,corpus/51548.txt,test,45769,51548: 50:292
+34901,John Stuart Mill,On Liberty,,https://www.gutenberg.org/ebooks/34901,corpus/34901.txt,test,46877,34901: 39:186
+11224,John Stuart Mill,Utilitarianism,,https://www.gutenberg.org/ebooks/11224,corpus/11224.txt,train,26827,11224: 14:126
+27083,John Stuart Mill,The Subjection of Women,,https://www.gutenberg.org/ebooks/27083,corpus/27083.txt,test,43612,27083: 5:104
+5669,John Stuart Mill,Considerations on Representative Government,,https://www.gutenberg.org/ebooks/5669,corpus/5669.txt,train,93396,5669: 28:347
+5123,John Stuart Mill,The Contest in America,,https://www.gutenberg.org/ebooks/5123,corpus/5123.txt,train,7406,5123: 5:29
+27942,John Stuart Mill,"A System of Logic, Ratiocinative and Inductive",,https://www.gutenberg.org/ebooks/27942,corpus/27942.txt,train,372568,27942: 31:2089
+10378,John Stuart Mill,Autobiography,,https://www.gutenberg.org/ebooks/10378,corpus/10378.txt,train,73928,10378: 19:212
+12004,John Stuart Mill,Essays on some unsettled Questions of Political Economy,,https://www.gutenberg.org/ebooks/12004,corpus/12004.txt,train,48290,12004: 20:447
+16833,John Stuart Mill,Auguste Comte and Positivism,,https://www.gutenberg.org/ebooks/16833,corpus/16833.txt,train,50299,16833: 6:179
+38138,John Stuart Mill,Socialism,,https://www.gutenberg.org/ebooks/38138,corpus/38138.txt,train,25081,38138: 13:154
+852,John Dewey,Democracy and Education: An Introduction to the Philosophy of Education,,https://www.gutenberg.org/ebooks/852,corpus/852.txt,train,135618,852: 6:597
+37423,John Dewey,How We Think,,https://www.gutenberg.org/ebooks/37423,corpus/37423.txt,train,62860,37423: 37:867
+41386,John Dewey,Human Nature and Conduct: An introduction to social psychology,,https://www.gutenberg.org/ebooks/41386,corpus/41386.txt,test,81682,41386: 26:465
+71000,John Dewey,The public and its problems,,https://www.gutenberg.org/ebooks/71000,corpus/71000.txt,train,52826,71000: 24:279
+53910,John Dewey,The School and Society,,https://www.gutenberg.org/ebooks/53910,corpus/53910.txt,train,22233,53910: 45:177
+29259,John Dewey,The Child and the Curriculum,,https://www.gutenberg.org/ebooks/29259,corpus/29259.txt,train,7181,29259: 10:56
+40957,John Dewey,Leibniz's New Essays Concerning the Human Understanding: A Critical Exposition,,https://www.gutenberg.org/ebooks/40957,corpus/40957.txt,train,67733,40957: 219:547
+25172,John Dewey,Moral Principles in Education,,https://www.gutenberg.org/ebooks/25172,corpus/25172.txt,train,9611,25172: 31:111
+40089,John Dewey,Reconstruction in Philosophy,,https://www.gutenberg.org/ebooks/40089,corpus/40089.txt,test,47824,40089: 30:275
+51525,John Dewey,"The Influence of Darwin on Philosophy, and other essays in contemporary thought",,https://www.gutenberg.org/ebooks/51525,corpus/51525.txt,train,63888,51525: 26:425
+60422,John Dewey,Outlines of a Critical Theory of Ethics,,https://www.gutenberg.org/ebooks/60422,corpus/60422.txt,train,55947,60422: 31:627
+26659,William James,"The Will to Believe, and Other Essays in Popular Philosophy",,https://www.gutenberg.org/ebooks/26659,corpus/26659.txt,train,92958,26659: 66:738
+621,William James,The Varieties of Religious Experience: A Study in Human Nature,,https://www.gutenberg.org/ebooks/621,corpus/621.txt,train,153952,621: 19:1282
+5116,William James,Pragmatism: A New Name for Some Old Ways of Thinking,,https://www.gutenberg.org/ebooks/5116,corpus/5116.txt,test,50551,5116: 40:481
+16287,William James,Talks To Teachers On Psychology; And To Students On Some Of Life's Ideals,,https://www.gutenberg.org/ebooks/16287,corpus/16287.txt,train,60663,16287: 52:546
+5117,William James,The Meaning of Truth,,https://www.gutenberg.org/ebooks/5117,corpus/5117.txt,train,50853,5117: 44:472
+32547,William James,Essays in Radical Empiricism,,https://www.gutenberg.org/ebooks/32547,corpus/32547.txt,train,45884,32547: 46:590
+11984,William James,A Pluralistic Universe,,https://www.gutenberg.org/ebooks/11984,corpus/11984.txt,train,70536,11984: 34:587
+20768,William James,Memories and Studies,,https://www.gutenberg.org/ebooks/20768,corpus/20768.txt,test,63730,20768: 11:550
+57628,William James,The Principles of Psychology,,https://www.gutenberg.org/ebooks/57628 | https://www.gutenberg.org/ebooks/57634,corpus/57628.txt,train,476473,57628: 68:2570 | 57634: 49:2392

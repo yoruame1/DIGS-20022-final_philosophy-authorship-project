@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+onnxruntime>=1.18
+tokenizers>=0.19
+jupyterlab>=4
