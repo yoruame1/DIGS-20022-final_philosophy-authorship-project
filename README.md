@@ -1,6 +1,6 @@
 # Who Wrote This?
 
-This project tests author attribution across 50 English-language philosophical works. It includes 40 training books and ten held-out books, two from each author.
+This project tests author attribution across 50 English-language philosophical works. It uses 40 books for training and ten for evaluation, with two held-out books per author. The notebook compares TF–IDF document similarity with logistic regression for prediction, and uses NMF and K-means to examine topic and author patterns.
 
 ## Files
 
@@ -11,7 +11,7 @@ This project tests author attribution across 50 English-language philosophical w
 
 ## Running the notebook
 
-Extract the whole archive before opening the notebook. In your Python environment, install the dependencies with `python -m pip install -r requirements.txt`, then launch Jupyter and run all cells. If you use a hosted notebook, start it in the directory containing the extracted raw_corpus folder and manifest. The zero-shot cell downloads a pinned model checkpoint once and caches it locally. Saved outputs are available without that download.
+Clone the repository or extract its ZIP before opening the notebook. In your Python environment, install the dependencies with `python -m pip install -r requirements.txt`, then launch Jupyter and run all cells. If you use a hosted notebook, start it in the directory containing the extracted raw_corpus folder and manifest.
 
 ## Corpus notes
 
